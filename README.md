@@ -26,7 +26,6 @@ Looking to get started as a Junior Software developer.
 ### 🤖 AI Related Projects
 | Project | Description | AI/LLM powered functionality | Tech Stack |
 |---------|-------------|------------|--------|
-| [CoAttribution](https://github.com/alastairlundy/CoAttribution) | Assists with assigning git commit attribution to AI agents and Humans. | None | C# .NET, Microsoft.Extensions.AI | 
 | [ModelsDotDevSharp](https://github.com/alastairlundy/ModelsDotDevSharp) | Typed .NET wrapper library around models.dev API | None | C# .NET |
 
 ## 📊 GitHub Stats
